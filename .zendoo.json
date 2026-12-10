@@ -1,0 +1,14 @@
+{
+  "title": "nodesplit-hybrid: code for \"Break to preserve: Hybrid node splitting for scalable multi-relatedness graph construction\"",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Yun, Jinhyuk",
+      "affiliation": "Soongsil University",
+      "orcid": "0000-0002-0218-1699"
+    }
+  ],
+  "description": "Code for the hybrid node split construction (BC, CC, DC) and the analyses reported in the manuscript submitted to the Journal of Informetrics, second revision.",
+  "license": "MIT",
+  "keywords": ["node splitting", "bibliographic coupling", "co-citation", "direct citation", "community detection", "scientometrics"]
+}
